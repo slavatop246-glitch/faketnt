@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "faketnt",
+  "version": "1.0.0",
+  "name": "FakeTNT",
+  "environment": "client",
+  "entrypoints": { "client": ["faketnt.FakeTnt"] },
+  "depends": { "fabricloader": "*", "minecraft": "1.21.11", "fabric-api": "*" }
+}
